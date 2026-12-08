@@ -1,0 +1,3 @@
+# CRM interno de iwait: no debe aparecer en buscadores.
+User-agent: *
+Disallow: /
